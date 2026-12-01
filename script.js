@@ -4,6 +4,7 @@ var pet_info = {
       happiness: 7
     };
 
+
 $(function() { // Makes sure that your function is called once all the DOM elements of the page are ready to be used.
     // Add a variable "pet_info" equal to a object with the name (string), weight (number), and happiness (number) of your pet
     //pet information and starting value
@@ -22,12 +23,18 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".care-tips").slideToggle(300);
     });
 })
+  // When Larry gets a treat, show that he is happy.
+    $('.treat-button').click(function(){
+    $('.pet-message').text("Larry is happy!");
+    });
+
     function clickedTreatButton() { console.log ("Hello");
       // Increase pet happiness
       // Increase pet weight
       pet_info.happiness += 2;
       pet_info.weight+= 1;
-      checkAndUpdatePetInfoInHtml("Mochi is happier after the treat!");
+      checkAndUpdatePetInfoInHtml("Larry is happier after the treat!");
+
       //showPetMessage("That treat was delicious!");
     }
     
@@ -36,7 +43,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Decrease pet weight
       pet_info.happiness += 2;
       pet_info.weight -= 1;
-      checkAndUpdatePetInfoInHtml("So much fun! Mochi wants to play again");
+      checkAndUpdatePetInfoInHtml("So much fun! Larry wants to play again");
       //showPetMessage("I had fun playing with you!");
     }
 
@@ -49,7 +56,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Decrease pet weight
       pet_info.happiness -= 2;
       pet_info.weight -= 1;
-      checkAndUpdatePetInfoInHtml("Mochi feels stronger after exercise!");
+      checkAndUpdatePetInfoInHtml("Larry feels stronger after exercise!");
       showPetMessage("I got some good excercise!");
       console.log("Go to sleep");
     }
@@ -66,7 +73,6 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       checkWeightAndHappinessBeforeUpdating();  
       updatePetInfoInHtml();
       showPetMessage(message)
-      console.table(pet_info)
     }
 
     function checkWeightAndHappinessBeforeUpdating() {
@@ -94,5 +100,3 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".pet-message").text(message);
       $(".pet-image").fadeTo(150,0.45).fadeTo(300,1) 
      }
-
-console.table(pet_info)
