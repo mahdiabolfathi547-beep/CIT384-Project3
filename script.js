@@ -4,7 +4,6 @@ var pet_info = {
       happiness: 7
     };
 
-
 $(function() { // Makes sure that your function is called once all the DOM elements of the page are ready to be used.
     // Add a variable "pet_info" equal to a object with the name (string), weight (number), and happiness (number) of your pet
     //pet information and starting value
@@ -67,6 +66,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       checkWeightAndHappinessBeforeUpdating();  
       updatePetInfoInHtml();
       showPetMessage(message)
+      console.table(pet_info)
     }
 
     function checkWeightAndHappinessBeforeUpdating() {
@@ -94,3 +94,5 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".pet-message").text(message);
       $(".pet-image").fadeTo(150,0.45).fadeTo(300,1) 
      }
+
+console.table(pet_info)
