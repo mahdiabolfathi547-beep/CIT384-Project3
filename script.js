@@ -101,4 +101,8 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".pet-image").fadeTo(150,0.45).fadeTo(300,1) 
      }
      console.table(pet_info)
+     console.log("I am logged using console.log()")
+     console.warn("I am logged using console.warn()")
+     console.error("I am logged using console.error()")
+
      
